@@ -2479,7 +2479,7 @@ dependencies = [
 
 [[package]]
 name = "nightlight-panel"
-version = "0.4.0"
+version = "0.5.0"
 dependencies = [
  "eframe",
  "nightlightd-core",
@@ -2489,7 +2489,7 @@ dependencies = [
 
 [[package]]
 name = "nightlight-tray"
-version = "0.4.0"
+version = "0.5.0"
 dependencies = [
  "ksni",
  "nightlightd-core",
@@ -2500,7 +2500,7 @@ dependencies = [
 
 [[package]]
 name = "nightlight-tui"
-version = "0.4.0"
+version = "0.5.0"
 dependencies = [
  "nightlightd-core",
  "ratatui",
@@ -2513,7 +2513,7 @@ dependencies = [
 
 [[package]]
 name = "nightlightd"
-version = "0.4.0"
+version = "0.5.0"
 dependencies = [
  "clap",
  "nightlightd-core",
@@ -2530,7 +2530,7 @@ dependencies = [
 
 [[package]]
 name = "nightlightd-core"
-version = "0.4.0"
+version = "0.5.0"
 dependencies = [
  "tempfile",
 ]
